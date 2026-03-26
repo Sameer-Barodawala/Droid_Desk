@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="80dp"
+    android:elevation="8dp"
+    app:cardCornerRadius="40dp"
+    app:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingEnd="12dp">
+
+        <FrameLayout
+            android:layout_width="80dp"
+            android:layout_height="80dp">
+
+            <!-- Pet Image -->
+            <ImageView
+                android:id="@+id/pet_image"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_pet_happy"
+                android:contentDescription="@string/pet_assistant"
+                android:scaleType="centerInside"
+                android:visibility="gone" />
+
+            <!-- Pet Emoji -->
+            <TextView
+                android:id="@+id/pet_emoji"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:textSize="36sp"
+                android:text="🐶" />
+
+            <!-- Badge for notifications (optional) -->
+            <TextView
+                android:id="@+id/notification_badge"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/badge_background"
+                android:gravity="center"
+                android:textColor="@android:color/white"
+                android:textSize="10sp"
+                android:visibility="gone"
+                android:text="3" />
+
+        </FrameLayout>
+
+        <!-- Microphone Button -->
+        <ImageView
+            android:id="@+id/mic_button"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/badge_background"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_btn_speak_now"
+            android:contentDescription="Listen"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

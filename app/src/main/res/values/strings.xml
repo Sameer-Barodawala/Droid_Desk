@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">DriodDesk</string>
+    <string name="app_logo">App Logo</string>
+    <string name="pet_assistant">Pet Assistant</string>
+
+    <!-- Auth Strings -->
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Error Messages -->
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_passwords_dont_match">Passwords do not match</string>
+    <string name="error_all_fields_required">All fields are required</string>
+
+    <!-- Existing strings... -->
+    <string name="accessibility_service_description">DroidDesk Playground Custom Buttons Override</string>
+</resources>

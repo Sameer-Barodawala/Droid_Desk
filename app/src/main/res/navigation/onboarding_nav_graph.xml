@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/onboarding_nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.drioddesk.ui.onboarding.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_login_to_welcome"
+            app:destination="@id/welcomeFragment"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.example.drioddesk.ui.onboarding.WelcomeFragment"
+        android:label="Welcome">
+        <action
+            android:id="@+id/action_welcome_to_petSelection"
+            app:destination="@id/petSelectionFragment"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/petSelectionFragment"
+        android:name="com.example.drioddesk.ui.onboarding.PetSelectionFragment"
+        android:label="Pet Selection">
+        <action
+            android:id="@+id/action_petSelection_to_summary"
+            app:destination="@id/summaryFragment"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/summaryFragment"
+        android:name="com.example.drioddesk.ui.onboarding.OnboardingSummaryFragment"
+        android:label="Summary" />
+
+</navigation>

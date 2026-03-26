@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Face -->
+    <path
+        android:fillColor="#FFD93B"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:pathData="M100,10 A90,90 0 1,1 99.9,10 Z"/>
+
+    <!-- Left Closed Eye -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M50,80 Q65,75 80,80"/>
+
+    <!-- Right Closed Eye -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M120,80 Q135,75 150,80"/>
+
+    <!-- Small Mouth -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M85,125 Q100,130 115,125"/>
+
+    <!-- Zzz -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M145,40 h20 l-20,20 h20"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M155,20 h15 l-15,15 h15"/>
+</vector>

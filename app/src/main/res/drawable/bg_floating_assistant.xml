@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Face -->
+    <path
+        android:fillColor="#FFD93B"
+        android:strokeColor="#000000"
+        android:strokeWidth="4"
+        android:pathData="
+            M100,10
+            A90,90 0 1,1 99.9,10
+            Z" />
+
+    <!-- Left Eye -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="
+            M65,80
+            m-10,0
+            a10,10 0 1,0 20,0
+            a10,10 0 1,0 -20,0" />
+
+    <!-- Right Eye -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="
+            M135,80
+            m-10,0
+            a10,10 0 1,0 20,0
+            a10,10 0 1,0 -20,0" />
+
+    <!-- Smile -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="
+            M60,115
+            Q100,155 140,115" />
+
+</vector>

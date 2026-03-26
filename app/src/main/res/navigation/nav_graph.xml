@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.drioddesk.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/securityFragment"
+        android:name="com.example.drioddesk.ui.security.SecurityFragment"
+        android:label="Security" />
+
+    <fragment
+        android:id="@+id/storageFragment"
+        android:name="com.example.drioddesk.ui.storage.StorageFragment"
+        android:label="Storage" />
+
+    <fragment
+        android:id="@+id/customizationFragment"
+        android:name="com.example.drioddesk.ui.customization.CustomizationFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/reviewFragment"
+        android:name="com.example.drioddesk.ui.review.ReviewFragment"
+        android:label="Review" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.drioddesk.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/developerDashboardFragment"
+        android:name="com.example.drioddesk.ui.community.DeveloperDashboardFragment"
+        android:label="Developer Dashboard" />
+
+    <fragment
+        android:id="@+id/communityFeedFragment"
+        android:name="com.example.drioddesk.ui.community.CommunityFeedFragment"
+        android:label="Community Feed" />
+
+    <fragment
+        android:id="@+id/petShowcaseFragment"
+        android:name="com.example.drioddesk.ui.community.PetShowcaseFragment"
+        android:label="Pet Showcase Gallery" />
+
+    <fragment
+        android:id="@+id/leaderboardFragment"
+        android:name="com.example.drioddesk.ui.community.LeaderboardFragment"
+        android:label="Global Leaderboard" />
+
+    <fragment
+        android:id="@+id/playgroundFragment"
+        android:name="com.example.drioddesk.ui.playground.PlaygroundFragment"
+        android:label="Developer Playground" />
+
+</navigation>
